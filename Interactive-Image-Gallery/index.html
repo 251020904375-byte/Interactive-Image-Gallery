@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Accessible interactive image gallery with mouse and keyboard support.">
+<title>Interactive Image Gallery</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/gallery.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<p class="eyebrow">IMAGE GALLERY</p>
+<h1>Explore the Outdoors</h1>
+<p class="intro">Move your mouse over a photo or use the Tab key to explore the gallery.</p>
+</header>
+<main>
+<section class="gallery" aria-labelledby="gallery-heading">
+<h2 id="gallery-heading">Six moments in nature</h2>
+<figure class="featured">
+<img id="featured-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85" alt="Mountain peaks reflected in a calm alpine lake">
+<figcaption id="image-caption" aria-live="polite">A quiet alpine lake surrounded by mountains</figcaption>
+</figure>
+<div class="thumbnail-grid" aria-label="Choose a gallery image">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" alt="Sunlight falling across a green mountain valley" data-caption="Sunlight falling across a green mountain valley">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80" alt="A peaceful path through a dense green forest" data-caption="A peaceful path through a dense green forest">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80" alt="A lake beneath dramatic mountain peaks" data-caption="A lake beneath dramatic mountain peaks">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=600&q=80" alt="A deer standing in a sunlit woodland" data-caption="A deer standing in a sunlit woodland">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=600&q=80" alt="Golden sunrise over a misty field" data-caption="Golden sunrise over a misty field">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=80" alt="A winding trail through a wide mountain landscape" data-caption="A winding trail through a wide mountain landscape">
+</div>
+</section>
+</main>
+<footer><p>Interactive Image Gallery · Mouse and keyboard accessible</p></footer>
+</body>
+</html>
